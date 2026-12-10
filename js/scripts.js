@@ -1,4 +1,4 @@
-/* ./js/scripts.js of trump-lies for trump-lies.bauska.org */
+/* ./js/scripts.js of Trump-Lies-2026 for lies-2026.bauska.org */
 (function($) {
   'use strict';
   var has3d,
