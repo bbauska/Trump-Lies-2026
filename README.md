@@ -2,6 +2,7 @@
 <h1 id="#trump-2026">Trump 2026 lies</h1>
 <h2>In a word mundacious</h2>
 <h3>Trump needs a brain stem</h3>
+<h3>Proof there is no IQ test for the most powerful job in the World</h3>
 <h2>Not Commander in Chief but America's 1st Commander in Queef</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <p>A little background<br>
