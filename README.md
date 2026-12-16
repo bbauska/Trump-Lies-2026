@@ -14,7 +14,7 @@ false claims from January 2017 to June, 2019 (2 1/2 years)</p>
 <p>On January 20, 2025 Trump became president a 2nd time. God save America. Grift? Yes. It 
 started immediately. Over 3.5 billion tallied so far, between Jan 20, 2025 and July 1, 2025.</p>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2>Trump's 13 BIGGEST lies in his first month back in office</h2>
+<h2>Trump's 13 BIGGEST lies in his first month back in office (Jan, 2025)</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <p>President Donald Trump moved at a blistering pace since Jan 20th, in his first month back in the White 
 House. He lied fast and furious, too.</p>
@@ -153,7 +153,7 @@ In fact, exit polls show he lost the youth vote to then-Vice President Kamala
 Harris. Even if these polls were off, there’s no basis for the claim that he won the 
 youth vote by 36.</p>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2>Trump's 100 BIGGEST lies in his first 100 days in office</h2>
+<h2>Trump's 100 BIGGEST lies in his first 100 days in office (Jan, 2025 - Apr, 2025)</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <p>President Donald Trump filled his first 100 days back in office with the same relentless 
 lying and inaccuracy that was a hallmark of his first presidency and his 2016 and 2024 
@@ -2332,7 +2332,7 @@ MARCH 2025
 – March 11, 2025 – Following nationwide protests at Tesla facilities and declines in Tesla’s stock in response to CEO Elon Musk’s role in the Trump administration, President Trump turned the White House lawn into a makeshift Tesla showroom. With Musk at his side, the influencer-in-chief strolled among five different Tesla models, eventually deciding to purchase a red Model S for use by his staff despite his repeated criticisms of electric vehicles in the past and his signing of an executive order revoking Biden-era electric vehicle targets. Trump’s said reason for the purchase was to help out Musk, who recently indicated he would donate $100 million to Trump political operation groups. “I think he’s been treated very unfairly by a very small group of people,” said Trump. “And I just want people to know that he can’t be penalized for being a patriot.” In response to a reporter’s question, Trump said he would consider labeling those committing violence against Tesla owners and dealerships as “domestic terrorists.”
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h3>Trump and Muskl sell Teslas at White House. (CTV)</h3>
+<h3>Trump and Musk sell Teslas at White House. (CTV)</h3>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 – March 12, 2025 – While speaking to reporters in the Oval Office, President Trump used the term “Palestinian” as a slur to describe Senate Minority Leader Charles Schumer and falsely stated that Schumer, who became the highest-ranking elected Jewish politician in American history as Senate majority leader, “was not Jewish.” “Schumer is a Palestinian as far as I’m concerned,” Trump said. "He’s become a Palestinian. He used to be Jewish. He’s not Jewish anymore. He’s a Palestinian.” Jewish and Muslim groups quickly condemned Trump’s remarks. Trump previously used the term “Palestinian” as a slur to refer to Schumer during rallies and in a social media post in February. He also used the term as a slur in his presidential debate with Joe Biden, calling Biden “a very bad Palestinian.”
