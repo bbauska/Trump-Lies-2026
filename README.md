@@ -1,5 +1,6 @@
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h1 id="#trump-2026">Trump 2026 lies</h1>
+<cite>Lies of all sizes from Jan, 2025 thru Dec, 2026</cite>
 <h2>In a word mundacious</h2>
 <h3>Trump needs a brain stem</h3>
 <h3>Proof there is no IQ test for the most powerful job in the World</h3>
