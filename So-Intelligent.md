@@ -31,8 +31,6 @@ Policy and Political Miscalculations
 
 • Tariff Whiplash and Economic Messaging (2025–2026). Economists and market observers criticized Trump’s erratic tariff announcements in 2025, such as abruptly imposing a 20% tariff on European Union goods—which triggered sharp drops in U.S. stock indexes—before issuing a 90-day pause. In 2026, commentators at The Atlantic also faulted his political instincts after he dismissed voter concerns over the cost of living as a "hoax" and stated he was not focused on Americans' financial situations during negotiations over Iran.
 
-
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Disputes Over Intelligence and National Security
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
@@ -79,19 +77,19 @@ Indy100's List of Trump Quotes</a>
 compiles remarks from his campaigns and second term that drew widespread public mockery.
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-71 of the most stupid things Donald Trump has ever said
+<h2>71 of the most stupid things Donald Trump has ever said</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-Whether you love him or hate him, 
+<p></p>Whether you love him or hate him, 
 <a href="https://www.indy100.com/politics/trump/donald-trump-funny">
-Donald Trump</a> is undoubtedly unafraid to speak his mind - even if it means getting ridiculed mercilessly by the internet.
+Donald Trump</a> is undoubtedly unafraid to speak his mind - even if it means getting ridiculed mercilessly by the internet.</p>
 
-From the invention of <a href="https://www.indy100.com/news/donald-trump-covfefe-tweet-twitter-politics-9184306">
-"covfefe"</a> (does anyone know what that is yet?), to the claim that you "can't be too greedy" (and don't we know it), there's truly no shortage of comedy gold that leaves the president's mouth.
+<p>From the invention of <a href="https://www.indy100.com/news/donald-trump-covfefe-tweet-twitter-politics-9184306">
+"covfefe"</a> (does anyone know what that is yet?), to the claim that you "can't be too greedy" (and don't we know it), there's truly no shortage of comedy gold that leaves the president's mouth.</p>
 
-It's been a whole year-and-a-half since he took office for the second time. So, naturally, we've rounded up the 
+<p>It's been a whole year-and-a-half since he took office for the second time. So, naturally, we've rounded up the 
 stupidest things 
 <a href="https://www.indy100.com/topic/donald-trump">
-Donald Trump</a> has ever said... subjectively, of course.
+Donald Trump</a> has ever said... subjectively, of course.</p>
 
 1. <a href="https://www.indy100.com/politics/trump/donald-trump-transgender-mice-speech-trending-memes">
   The Biden administration spent $8 million making mice transgender</a>
